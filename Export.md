@@ -4,7 +4,7 @@
 1. ~~Skip disabled fills and borders~~
 1. Add "Save raw colours in comments" checkbox
 1. Export styles with non-unique name correctly
-1. Another thing that made me think along these lines, is that perhaps also including the library source in the comments for themes (such as Carbon) that reference several outside documents (See details below)
+1. [Done][To release] Another thing that made me think along these lines, is that perhaps also including the library source in the comments for themes (such as Carbon) that reference several outside documents (See details below)
 1. 
 
 
